@@ -13,3 +13,7 @@ Lab Actvity 2: Discussion
 Discuss how you manage to do the posts and the notification efficiently. Also, how you’ve accomplished the enhancement states the challenges and how you address them 
 
 I first added new dart files, notification & notification_screen then insert the source code on the given pdf file. Then after that i started to make enhancements, I first added two items on the bottom navigation bar which is profile and friends, then I implemented the dynamic app bar title that automatically change when switched to different panel. The next thing I did was to change the color pallete of the application which i simply change the color on the constant dart file.
+
+Lab Act 3 Discussion: 
+
+I learned how to add images through link image address on the photos part of the profile. i have a hard time when i rename the files and add new files on screens but with correct import I made it hehe. 

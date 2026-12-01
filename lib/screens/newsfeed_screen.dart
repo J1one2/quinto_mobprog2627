@@ -1,4 +1,4 @@
-import 'package:quinto_labact1a/widgets/newsfeed_card.dart';
+import 'package:quinto_labact1a/widgets/post_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NewsfeedScreen extends StatelessWidget {
@@ -86,6 +86,8 @@ class NewsfeedScreen extends StatelessWidget {
           date: '1 hour ago',
           numOfLikes: 10,
           avatarPath: 'assets/images/profile.jpeg',
+          //postImage: 'assets/images/console.jpeg',
+          postImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ERgIy1sHV5-aUh_86vXrXsW1TF1LglMKs5aVUJdLBw&s=10',
         ),
       ],
     );

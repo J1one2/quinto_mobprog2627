@@ -1,7 +1,6 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:quinto_labact1a/widgets/action_button.dart';
 import 'package:quinto_labact1a/widgets/custom_text.dart';
-import 'package:quinto_labact1a/widgets/post_image.dart';
 import 'package:quinto_labact1a/widgets/user_avatar.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -12,6 +11,7 @@ class NewsfeedCard extends StatelessWidget {
   final int numOfLikes;
   final String? imagePath;
   final String? avatarPath;
+  final String? postImage;
 
   const NewsfeedCard({
     super.key,
@@ -21,6 +21,7 @@ class NewsfeedCard extends StatelessWidget {
     this.numOfLikes = 0,
     this.imagePath,
     this.avatarPath,
+    this.postImage,
   });
 
   @override
@@ -82,7 +83,9 @@ class NewsfeedCard extends StatelessWidget {
               color: Colors.black,
             ),
             SizedBox(height: ScreenUtil().setHeight(5)),
-            if (imagePath != null) PostImage(imagePath: imagePath!),
+
+            _buildPostImage(),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
@@ -134,5 +137,15 @@ class NewsfeedCard extends StatelessWidget {
         ),
       ),
     );
+  }
+
+  Widget _buildPostImage() {
+    if (postImage == null) {
+      return const SizedBox.shrink();
+    } else if (postImage!.startsWith('http')) {
+      return Image.network(postImage!);
+    } else {
+      return Image.asset(postImage!);
+    }
   }
 }

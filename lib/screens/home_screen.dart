@@ -2,6 +2,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:quinto_labact1a/constant.dart';
 import 'package:quinto_labact1a/screens/newsfeed_screen.dart';
 import 'package:quinto_labact1a/screens/notification_screen.dart';
+import 'package:quinto_labact1a/screens/profile_screen.dart';
 import 'package:quinto_labact1a/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -41,7 +42,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
           NotificationScreen(),
 
-          Center(child: Text('Profile Screen')),
+          ProfileScreen(),
         ],
       ),
 
@@ -87,7 +88,7 @@ class _HomeScreenState extends State<HomeScreen> {
       case 2:
         return 'Notifications';
       case 3:
-        return 'Profile';
+        return 'Justine Quinto';
       default:
         return 'UpItUp';
     }
