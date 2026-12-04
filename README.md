@@ -16,4 +16,4 @@ I first added new dart files, notification & notification_screen then insert the
 
 Lab Act 3 Discussion: 
 
-I learned how to add images through link image address on the photos part of the profile. i have a hard time when i rename the files and add new files on screens but with correct import I made it hehe. 
+I learned how to add images through link image address on the photos part of the profile. i have a hard time when i rename the files and add new files on screens but with correct import I made it hehe..
