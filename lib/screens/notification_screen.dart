@@ -1,5 +1,5 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:quinto_labact1a/widgets/notification.dart';
+import 'package:quinto_labact1a/widgets/custom_info.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NotificationScreen extends StatefulWidget {
