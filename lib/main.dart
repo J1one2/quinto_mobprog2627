@@ -1,8 +1,7 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import 'package:quinto_labact1a/screens/home_screen.dart';
-import 'package:quinto_labact1a/screens/newsfeed_screen.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:quinto_labact1a/screens/notification_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -17,18 +16,17 @@ class MainApp extends StatelessWidget {
       designSize: const Size(412, 715),
       minTextAdapt: true,
       splitScreenMode: true,
-      builder: (_, child) {
+      builder: (context, child) {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
-          title: "Flutter Demo",
-          initialRoute: "/home",
-          routes: {
-            "/newsfeed": (context) => const NewsfeedScreen(),
-            "/home": (context) => const HomeScreen(),
-            "/notifications": (context) => const NotificationScreen(),
-          },
-        ); // MaterialApp
+          title: 'Facebook Replication',
+          theme: ThemeData(
+            scaffoldBackgroundColor: const Color(0xFFF0EFF5),
+            useMaterial3: true,
+          ),
+          home: const HomeScreen(),
+        );
       },
-    ); // ScreenUtilInit
+    );
   }
 }

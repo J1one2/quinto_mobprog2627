@@ -1,10 +1,9 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:quinto_labact1a/constant.dart';
 import 'package:quinto_labact1a/screens/detail_screen.dart';
+import 'package:quinto_labact1a/widgets/custom_image.dart';
 import 'package:quinto_labact1a/widgets/custom_text.dart';
 
-// dating notification file
 class CustomInfo extends StatelessWidget {
   const CustomInfo({
     super.key,
@@ -12,85 +11,79 @@ class CustomInfo extends StatelessWidget {
     required this.post,
     required this.description,
     this.avatarImage,
-    this.icon = const Icon(Icons.person),
+    this.postLabel = 'Posted: ',
+    this.showMenu = true,
     this.date = '',
     this.numOfLikes = 0,
     this.atProfiles = false,
     this.imageUrl = '',
   });
 
-  final String? avatarImage;
   final String name;
   final String post;
   final String description;
-
-  final Icon icon;
+  final String? avatarImage;
+  final String postLabel;
+  final bool showMenu;
   final String date;
   final int numOfLikes;
-  final bool atProfiles;
+  final bool
+  atProfiles; // true = nasa profile (About), hindi magbubukas ng DetailScreen
   final String imageUrl;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      padding: EdgeInsets.all(ScreenUtil().setSp(15)),
-      child: InkWell(
-        onTap: () {
-          atProfiles
-              ? print('Navigating to profile of $name')
-              : Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => DetailScreen(
-                      userName: name,
-                      postContent: post,
-                      date: date,
-                      numOfLikes: numOfLikes,
-                      imageUrl: imageUrl,
-                      profileImageUrl: avatarImage ?? '',
-                    ),
-                  ),
-                );
-        },
+    return InkWell(
+      onTap: () {
+        if (atProfiles) {
+          debugPrint('Navigating to profile of $name');
+        } else {
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => DetailScreen(
+                userName: name,
+                postContent: post,
+                date: date,
+                numOfLikes: numOfLikes,
+                imageUrl: imageUrl,
+                profileImageUrl: avatarImage ?? '',
+              ),
+            ),
+          );
+        }
+      },
+      child: Container(
+        padding: EdgeInsets.all(ScreenUtil().setSp(15)),
         child: Row(
           children: [
-            CircleAvatar(
-              radius: ScreenUtil().setSp(25),
-              backgroundImage: avatarImage != null
-                  ? NetworkImage(avatarImage!)
-                  : null,
-              child: avatarImage == null ? const Icon(Icons.person) : null,
-            ),
-
+            CustomAvatar(imagePath: avatarImage, radius: 22.r),
             SizedBox(width: ScreenUtil().setSp(10)),
-
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                CustomText(
-                  text: name,
-                  fontSize: ScreenUtil().setSp(20),
-                  color: fbDarkPrimary,
-                  fontWeight: FontWeight.w800,
-                ),
-
-                CustomText(
-                  text: 'Posted: $post',
-                  fontSize: ScreenUtil().setSp(13),
-                  color: fbDarkPrimary,
-                ),
-
-                CustomText(
-                  text: description,
-                  fontSize: ScreenUtil().setSp(12),
-                  color: fbDarkPrimary,
-                  fontStyle: FontStyle.italic,
-                ),
-              ],
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  CustomText(
+                    text: name,
+                    fontSize: ScreenUtil().setSp(20),
+                    color: Colors.black,
+                    fontWeight: FontWeight.w800,
+                  ),
+                  CustomText(
+                    text: '$postLabel$post',
+                    fontSize: ScreenUtil().setSp(13),
+                    color: Colors.black,
+                  ),
+                  CustomText(
+                    text: description,
+                    fontSize: ScreenUtil().setSp(12),
+                    color: Colors.black,
+                    fontStyle: FontStyle.italic,
+                  ),
+                ],
+              ),
             ),
-
-            const Spacer(),
-            const Icon(Icons.more_horiz),
+            if (showMenu) const Icon(Icons.more_horiz),
           ],
         ),
       ),

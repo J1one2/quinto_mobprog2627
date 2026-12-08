@@ -1,4 +1,4 @@
-import 'package:flutter/widgets.dart';
+import 'package:flutter/material.dart';
 
 class CustomText extends StatelessWidget {
   const CustomText({
@@ -9,7 +9,7 @@ class CustomText extends StatelessWidget {
     this.fontWeight = FontWeight.normal,
     this.textAlign = TextAlign.left,
     this.letterSpacing = 0,
-    this.fontFamily = 'Frutiger',
+    this.fontFamily = 'Inter',
     this.fontStyle = FontStyle.normal,
   });
 
@@ -33,7 +33,7 @@ class CustomText extends StatelessWidget {
         letterSpacing: letterSpacing,
         fontFamily: fontFamily,
         fontStyle: fontStyle,
-      ), // TextStyle
-    ); // Text
+      ),
+    );
   }
 }

@@ -1,10 +1,12 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import 'package:quinto_labact1a/constant.dart';
 import 'package:quinto_labact1a/screens/newsfeed_screen.dart';
-import 'package:quinto_labact1a/screens/notification_screen.dart';
-import 'package:quinto_labact1a/screens/profile_screen.dart';
 import 'package:quinto_labact1a/widgets/custom_text.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:quinto_labact1a/screens/notification_screen.dart';
+import 'package:quinto_labact1a/widgets/custom_button.dart';
+import 'package:quinto_labact1a/screens/profile_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -16,74 +18,92 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   int _selectedIndex = 0;
 
+  final PageController _pageController = PageController();
+
+  @override
+  void dispose() {
+    _pageController.dispose();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         shadowColor: fbTextColorWhite,
-        elevation: 1,
+        elevation: 2,
 
         title: CustomText(
-          text: _getAppBarTitle(),
-          fontSize: ScreenUtil().setSp(25),
+          text: _selectedIndex == 0
+              ? 'UpItUp'
+              : _selectedIndex == 1
+              ? 'Notification'
+              : 'Profile',
+          fontSize: 25.sp,
           color: fbPrimary,
-          fontFamily: 'Klavika',
-          fontWeight: FontWeight(700),
+          fontWeight: FontWeight.bold,
+          fontFamily: 'Inter',
         ),
       ),
 
-      // Screen navigation without swiping
-      body: IndexedStack(
-        index: _selectedIndex,
-        children: const <Widget>[
-          NewsfeedScreen(),
+      body: PageView(
+        controller: _pageController,
+        physics: const NeverScrollableScrollPhysics(),
 
-          NotificationScreen(),
+        children: [
+          const NewsfeedScreen(),
+          const NotificationScreen(),
+          const ProfileScreen(),
 
-          ProfileScreen(),
+          // Profile screen placeholder
+          Center(
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                CustomButton(
+                  buttonName: 'Follow',
+                  buttonType: 'elevated',
+                  onPressed: () {},
+                ),
+                SizedBox(width: 10.w),
+                CustomButton(buttonName: 'Message', onPressed: () {}),
+              ],
+            ),
+          ),
         ],
-      ),
 
-      // Bottom Navigation Bar
-      bottomNavigationBar: BottomNavigationBar(
-        type: BottomNavigationBarType.fixed,
-
-        showUnselectedLabels: false,
-        showSelectedLabels: false,
-
-        selectedItemColor: fbPrimary,
-        unselectedItemColor: Colors.grey,
-
-        currentIndex: _selectedIndex,
-        onTap: (index) {
+        onPageChanged: (page) {
           setState(() {
-            _selectedIndex = index;
+            _selectedIndex = page;
           });
         },
+      ),
+
+      bottomNavigationBar: BottomNavigationBar(
+        showUnselectedLabels: false,
+        showSelectedLabels: false,
+        onTap: _onTappedBar,
 
         items: const [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
-
           BottomNavigationBarItem(
             icon: Icon(Icons.notifications),
             label: 'Notifications',
           ),
-
           BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
         ],
+
+        selectedItemColor: fbPrimary,
+        currentIndex: _selectedIndex,
       ),
     );
   }
 
-  String _getAppBarTitle() {
-    if (_selectedIndex case 0) {
-      return 'UpItUp';
-    } else if (_selectedIndex case 1) {
-      return 'Notifications';
-    } else if (_selectedIndex case 2) {
-      return 'Justine Quinto';
-    } else {
-      return 'UpItUp';
-    }
+  void _onTappedBar(int value) {
+    setState(() {
+      _selectedIndex = value;
+    });
+
+    _pageController.jumpToPage(value);
   }
 }

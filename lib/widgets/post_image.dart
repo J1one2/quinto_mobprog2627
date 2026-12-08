@@ -1,5 +1,6 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:quinto_labact1a/widgets/custom_image.dart';
 
 class PostImage extends StatelessWidget {
   final String imagePath;
@@ -7,9 +8,11 @@ class PostImage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ClipRRect(
-      borderRadius: BorderRadius.circular(ScreenUtil().setSp(8)),
-      child: Image.asset(imagePath, width: double.infinity, fit: BoxFit.cover),
+    return CustomImage(
+      path: imagePath,
+      width: double.infinity,
+      height: 180.h,
+      fit: BoxFit.cover,
     );
   }
 }

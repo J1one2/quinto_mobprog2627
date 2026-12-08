@@ -20,7 +20,3 @@ I learned how to add images through link image address on the photos part of the
 
 
 
-
-Doon na sa image ng post trinatry mo yung sa newsfeed postimage yung link na galing sa website, sunod na nito is yung sa notification na yung 4a need ma pagana muna natin yun 
-
-custominfo sa newsfeedscreen 4a latest 
