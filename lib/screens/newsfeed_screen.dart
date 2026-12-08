@@ -11,35 +11,35 @@ class NewsfeedScreen extends StatelessWidget {
         // ORIGINAL POSTS
 
         PostCard(
-          userName: 'Steve Justine',
-          postContent: 'I can do this all night! #AvengersAssemble',
-          date: 'December 1, 2026',
-          numOfLikes: 10,
-          profileImage: 'assets/images/mobprog.jpg', // asset
+          userName: 'Clarkne',
+          postContent:
+              'First post on UpItUP! Excited to connect with everyone here.',
+          date: 'November 30, 2026',
+          numOfLikes: 42,
+          profileImage: 'assets/images/me.jpg', // asset
         ),
         PostCard(
-          userName: 'Tony Stark',
-          postContent: 'I am Iron Man. #GeniusBillionairePlayboyPhilanthropist',
+          userName: 'Walter White',
+          postContent: 'I am not in danger, Skyler. I am the danger, and adds, I am the one who knocks.',
           date: 'December 2, 2026',
-          numOfLikes: 3000,
-          profileImage:
-              'https://api.dicebear.com/9.x/avataaars/png?seed=Tony', // network
-          postImage: 'https://picsum.photos/seed/ironman/800/450', // network
+          numOfLikes: 3251,
+          profileImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdWrrnRuO4hsPo0g0DajeMWRSnAs8ADCGsAf3NCU-TOQ&s=10',
+          postImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ_FRvVHJMTYwphVfKXswfmxAe9lDPSnRwZUKL9fQP06baB9y58gt3Anw&s=10', // network
         ),
         PostCard(
           userName: 'Peter Parker',
           postContent: 'Just another day protecting New York!',
           date: 'December 3, 2026',
           numOfLikes: 125,
-          profileImage: '', // empty, dapat person icon
+          profileImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqRP7iFtufu84ojA2nN1a8KX65sWQSR8T1qOVvnmPL-Q&s=10',
         ),
         PostCard(
           userName: 'Natasha Romanoff',
           postContent: 'Stay focused. Stay strong.',
           date: 'December 4, 2026',
           numOfLikes: 245,
-          profileImage: 'https://invalid-link.example/wrong.jpg', // sira, dapat person icon
-          postImage: 'https://invalid-link.example/wrong.jpg', // sira, dapat fallback box
+          profileImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfs5YXNgoFO_sqOk5N8om9H3o_jmc2OmT_Ty_-V81GhQ&s=10',
+          postImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGTvdQocKU5c_64H0oUrcPJZ8eoCMeCg5_pcXrqBKW5g&s=10',
         ),
 
         PostCard(

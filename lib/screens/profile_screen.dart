@@ -18,11 +18,11 @@ class _ProfileScreenState extends State<ProfileScreen>
     with SingleTickerProviderStateMixin {
   // PALITAN MO ITO NG SARILI MONG DETAILS
   final String profileName = 'Justine Clark Quinto';
-  final String followers = '1K';
-  final String following = '200';
-  final String coverImage = 'https://picsum.photos/seed/profile_cover/800/400';
-  final String avatarImage =
-      'https://api.dicebear.com/9.x/avataaars/png?seed=Quinto';
+  final String followers = '67k';
+  final String following = '76';
+  final String coverImage =
+      'https://images.unsplash.com/photo-1422464804701-7d8356b3a42f?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';
+  final String avatarImage = 'assets/images/me.jpg'; // asset image
 
   late final TabController _tabController;
 
@@ -87,19 +87,18 @@ class _ProfileScreenState extends State<ProfileScreen>
       children: [
         CustomInfo(
           name: 'Works',
-          post: 'Student',
-          description: 'Palitan mo ng sarili mong detalye',
-          avatarImage: 'https://picsum.photos/seed/works/200/200',
-          postLabel: '',
+          post: 'Programmer at Quinto Lab',
+          description: 'Claude Company, Inc.',
+          avatarImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBtytFZ_ZKBE2vF_C0Nr3OxIns8FiJSW-Q79Sw-yDQNw&s=10',
           showMenu: false,
           atProfiles: true,
         ),
         const Divider(),
         CustomInfo(
           name: 'Education',
-          post: 'BS Computer Science',
-          description: 'Palitan mo ng pangalan ng school mo',
-          avatarImage: 'https://picsum.photos/seed/education/200/200',
+          post: 'BS Information Technology',
+          description: 'National University',
+          avatarImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKcRq802piwdJv4rMfNqD1y3_cEm1YUF789LcWA_gFcA&s=10',
           postLabel: '',
           showMenu: false,
           atProfiles: true,
@@ -108,9 +107,9 @@ class _ProfileScreenState extends State<ProfileScreen>
         const Divider(),
         CustomInfo(
           name: 'Hobbies',
-          post: 'Coding and Gaming',
-          description: 'Palitan mo ng mga hilig mo',
-          avatarImage: 'https://picsum.photos/seed/hobbies/200/200',
+          post: 'Movies, Coding, Gaming',
+          description: 'Watching movies, coding apps, and playing games in my free time.',
+          avatarImage: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDXBaKsXFWbnvlnjxn52TVz4iTj-nyVSTRs8CIxBqJqw&s=10',
           postLabel: '',
           showMenu: false,
           atProfiles: true,
@@ -122,12 +121,12 @@ class _ProfileScreenState extends State<ProfileScreen>
   Widget _photos() {
     // Pwede kang magdagdag o magbawas ng seed. Iba-ibang larawan ang bawat isa.
     final List<String> photos = [
-      'https://picsum.photos/seed/photo1/400/400',
-      'https://picsum.photos/seed/photo2/400/400',
-      'https://picsum.photos/seed/photo3/400/400',
-      'https://picsum.photos/seed/photo4/400/400',
-      'https://picsum.photos/seed/photo5/400/400',
-      'https://picsum.photos/seed/photo6/400/400',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzgH4Tduky5ofAlOZL2c84B72d7GewWEsw3ONJ85cvEw&s=10',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLW3Mq-Q9faifgk-vD75kcxgTHaOcYB4ZrUuAZqEM8MA&s',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLpHy5LvwqAaqNhfTNZ77qz8IED4t7OlrzePAOD6bT5Q&s=10',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb2RlUZVzYu8WuHxy63OCL6sJKlTnYlrqAXNfiArgTZA&s=10',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH62lGCTyW3Shh8Cpb4AmmsoaTFca3csr4_akWm2LTBA&s=10',
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn8FGrfbTcRleAkxBdB_pyT3aSPWTT9CfXGe5pXSYIyg&s=10',
     ];
 
     return GridView.count(
