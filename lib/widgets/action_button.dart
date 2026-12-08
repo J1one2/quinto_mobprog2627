@@ -48,7 +48,7 @@ class _LikeButtonState extends State<LikeButton> {
     return ActionButton(
       icon: _isLiked ? Icons.thumb_up : Icons.thumb_up_outlined,
       label: _likes.toString(),
-      color: _isLiked ? fbPrimary : fbDarkPrimary,
+      color: _isLiked ? const Color.fromARGB(255, 255, 196, 1) : fbDarkPrimary,
       onPressed: () {
         setState(() {
           _isLiked = !_isLiked;

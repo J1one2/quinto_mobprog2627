@@ -17,10 +17,10 @@ class NewsfeedScreen extends StatelessWidget {
         ),
         NewsfeedCard(
           userName: 'Jason Momoa',
-          postContent: 'Play GTA 6 Now on PS5',
+          postContent: 'hisdasdasdasd',
           date: 'November 19, 2026',
           numOfLikes: 3000,
-          imagePath: 'assets/images/console.jpeg',
+          imagePath: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaN4X0dglkfa_L0V6ujqnw9zZh-PXBg2UVF5Bd5TdCGA&s=10',
           avatarPath: 'assets/images/profile.jpeg',
         ),
 

@@ -44,7 +44,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         const CircleAvatar(
                           radius: 50,
                           backgroundImage: NetworkImage(
-                            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDurc1tnaOpmQRto8Bok8VRK3rrI0WVDt4LFVIO2wubsgJHAjPbm1i9w-iuT4njbr_YEZOKWL4eNh7dEYDTIdtkhljV8WjdZzoveey6odPtQ&s=10',
+                            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPqSM2pSWMeqBnXKEw5R0K4Y7ymo6SCOgCCEaagNzrIA&s=10', //profile picture
                           ),
                         ),
                         Positioned(

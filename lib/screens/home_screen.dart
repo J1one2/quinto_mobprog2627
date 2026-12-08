@@ -38,8 +38,6 @@ class _HomeScreenState extends State<HomeScreen> {
         children: const <Widget>[
           NewsfeedScreen(),
 
-          Center(child: Text('Friends Screen')),
-
           NotificationScreen(),
 
           ProfileScreen(),
@@ -66,8 +64,6 @@ class _HomeScreenState extends State<HomeScreen> {
         items: const [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
 
-          BottomNavigationBarItem(icon: Icon(Icons.people), label: 'Friends'),
-
           BottomNavigationBarItem(
             icon: Icon(Icons.notifications),
             label: 'Notifications',
@@ -80,17 +76,14 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   String _getAppBarTitle() {
-    switch (_selectedIndex) {
-      case 0:
-        return 'UpItUp';
-      case 1:
-        return 'Friends';
-      case 2:
-        return 'Notifications';
-      case 3:
-        return 'Justine Quinto';
-      default:
-        return 'UpItUp';
+    if (_selectedIndex case 0) {
+      return 'UpItUp';
+    } else if (_selectedIndex case 1) {
+      return 'Notifications';
+    } else if (_selectedIndex case 2) {
+      return 'Justine Quinto';
+    } else {
+      return 'UpItUp';
     }
   }
 }

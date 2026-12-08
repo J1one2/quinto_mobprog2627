@@ -17,140 +17,140 @@ class NotificationScreenState extends State<NotificationScreen> {
       width: ScreenUtil().screenWidth,
       child: ListView(
         children: [
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
           ),
           Divider(),
 
-          NotificationWidget(
+          CustomInfo(
             description: 'liked your post.',
             post: 'Your latest post',
             name: 'Lucia Caminos',
